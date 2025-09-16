@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Calculator</title>
+    <link rel="icon" href="img/cal.png" type="image/x-icon" />
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="calculator-container">
+        <h1 class="title">🧮 Calculator</h1>
+        <div class="calculator">
+            <input type="text" class="display" id="display" disabled />
+            <div class="history-display" id="historyDisplay"></div>
+            
+            <div class="buttons" id="buttonsContainer">
+                <!-- Buttons will be loaded by script.js -->
+            </div>
+
+            <div class="bottom-buttons">
+                <button class="btn mode" id="modeToggle">More</button>
+                <button class="btn history" id="history">History</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
